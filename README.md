@@ -35,14 +35,6 @@ My completed project notebooks and supporting materials are organized in the Goo
 
 [Access My AI for Business Project Portfolio](https://drive.google.com/drive/folders/1nrrmk52cdi7_s7u1pasy3_w0kAFJOYod?usp=sharing)<br>
 
-## Individual Project Notebooks<br>
-
-- [Project 3 – Support Vector Machines](https://colab.research.google.com/drive/1j8yIHvjWHcZQRdrBF472cr9V3hlufGPK)<br>
-- [Project 4 – Decision Trees](https://colab.research.google.com/drive/17m0lzN0g3kBicAfF8nYqSQ3jkCQFCQ3u)<br>
-- [Project 5 – Dimensionality Reduction](https://colab.research.google.com/drive/1f9s75SAx8uqyCEmlRAEqS2DhKumo2c_P)<br>
-- [Project 6 – Artificial Neural Networks](https://colab.research.google.com/drive/1_0xGKhirkrQEAV-D4kiUdx276IdLtq9y)<br>
-- [Project 7 – Natural Language Processing](https://colab.research.google.com/drive/12-Yfa_v16QKzbrsCRWBfJ10NUoWs3kfp)<br>
-
 ---
 
 **Portfolio developed by Saiteja Surabhi | Southwest Baptist University | 2026**<br>
